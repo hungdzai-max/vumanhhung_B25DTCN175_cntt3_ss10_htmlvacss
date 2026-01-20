@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #faf7f2;
+    color: #222;
+}
+
+.header {
+    background: #1f1f1f;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 40px;
+}
+
+.header h3 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.header .menu a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+.header .menu a:hover {
+    text-decoration: underline;
+}
+
+.main {
+    max-width: 900px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.main > h2 {
+    margin-bottom: 30px;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.card {
+    background: white;
+    max-width: 520px;
+    margin: 0 auto 60px;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.card img.food {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.mcard h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.card .button {
+    color: #c58b2b;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.main > h2:nth-of-type(2) {
+    margin-bottom: 25px;
+}
+
+.card2 {
+    background: white;
+    text-align: left;
+    padding: 18px 22px;
+    border-radius: 10px;
+    margin-bottom: 16px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.card2 h2 {
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.card2 p {
+    font-size: 13px;
+    color: #666;
+    line-height: 1.5;
+}
+
+.footer {
+    background: #1f1f1f;
+    color: white;
+    text-align: center;
+    padding: 14px;
+    font-size: 13px;
+    margin-top: 60px;
+}
